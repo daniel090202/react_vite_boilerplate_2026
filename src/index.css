@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  /* === Breakpoints === */
+  --breakpoint-xs: 480px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+  --breakpoint-3xl: 1600px;
+  --breakpoint-4xl: 1920px;
+  --breakpoint-5xl: 2560px;
+  --breakpoint-6xl: 3840px;
+
+  /* === Brand Colors === */
+  --color-primary: #004831;
+  --color-secondary: #afca31;
+  --color-light: #f5f5f5;
+  --color-text-gray: #9e9e9e;
+  --color-neutral: #4b4b4b;
+  --color-white: #ffffff;
+}
