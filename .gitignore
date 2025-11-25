@@ -89,3 +89,4 @@ $RECYCLE.BIN/
 .tmp
 temp
 tmp
+package-lock.json
